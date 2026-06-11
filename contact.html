@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Kameriya Flour Mill</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">KF</span>
+          <span>
+            <strong data-i18n="brandName">Kameriya Flour Mill</strong>
+            <small data-i18n="brandTagline">Fresh from the mill</small>
+          </span>
+        </a>
+        <nav class="site-nav">
+          <a href="about.html" data-i18n="navAbout">About</a>
+          <a href="products.html" data-i18n="navProducts">Products</a>
+          <a href="process.html" data-i18n="navProcess">Process</a>
+          <a href="gallery.html" data-i18n="navGallery">Gallery</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+        <button id="langToggle" class="lang-toggle" type="button">हिंदी</button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact us</p>
+          <h1 data-i18n="contactTitle">We are ready to answer your product and order questions</h1>
+          <p data-i18n="contactIntro">Call, message, or visit us for retail orders, wholesale inquiries, or delivery information.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="card">
+            <h2 data-i18n="contactDetailsTitle">Get in touch</h2>
+            <ul class="check-list">
+              <li><strong data-i18n="phoneLabel">Phone:</strong> +91 70000 54727</li>
+              <li><strong data-i18n="whatsappLabel">WhatsApp:</strong> +91 70000 54727</li>
+              <li><strong data-i18n="emailLabel">Email:</strong> porwalanshull776@gmail.com</li>
+              <li><strong data-i18n="addressLabel">Address:</strong> Mangal Nagar, Agar Road, Ujjain, MP, Naka No. 5</li>
+            </ul>
+            <a class="btn btn-primary" href="https://wa.me/917000054727" target="_blank" rel="noreferrer" data-i18n="contactWhatsAppCta">Message on WhatsApp</a>
+          </div>
+          <div class="card">
+            <h2 data-i18n="inquiryTitle">Send an inquiry</h2>
+            <form class="contact-form">
+              <input type="text" name="name" placeholder="Your Name" required />
+              <input type="email" name="email" placeholder="Your Email" required />
+              <input type="text" name="phone" placeholder="Phone Number" />
+              <textarea rows="4" name="message" placeholder="Tell us about your requirement" required></textarea>
+              <button class="btn btn-primary" type="submit" data-i18n="submitLabel">Submit Inquiry</button>
+              <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-bg">
+        <div class="container map-box">
+          <iframe title="Company location" src="https://www.google.com/maps?q=Ujjain%20Mangal%20Nagar%20Agar%20Road%20Naka%20No.%205&output=embed"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <strong data-i18n="footerTitle">Kameriya Flour Mill</strong>
+          <p data-i18n="footerText">Your trusted source for fresh flours and whole grains.</p>
+        </div>
+        <div>
+          <a href="contact.html" data-i18n="footerContact">Contact Us</a>
+          <a href="https://wa.me/917000054727" target="_blank" rel="noreferrer" data-i18n="footerWhatsApp">WhatsApp Order</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="32" fill="#FFF8E7"/>
+  <rect x="140" y="150" width="520" height="300" rx="24" fill="#FFFDF7"/>
+  <circle cx="260" cy="310" r="110" fill="#D4A017"/>
+  <circle cx="400" cy="280" r="130" fill="#F2C96B"/>
+  <circle cx="560" cy="320" r="100" fill="#D4A017"/>
+  <rect x="200" y="430" width="400" height="24" rx="12" fill="#6F4E37"/>
+  <text x="400" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6F4E37">Besan & Flour Grains</text>
+</svg>

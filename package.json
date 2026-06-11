@@ -1,0 +1,13 @@
+{
+  "name": "flour-mill-site",
+  "version": "1.0.0",
+  "description": "Flour mill website with local inquiry database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "lowdb": "^7.0.0"
+  }
+}

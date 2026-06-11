@@ -1,0 +1,11 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="32" fill="#FFF8E7"/>
+  <rect x="120" y="150" width="560" height="320" rx="24" fill="#D4A017"/>
+  <rect x="170" y="220" width="120" height="210" rx="12" fill="#6F4E37"/>
+  <rect x="330" y="190" width="120" height="240" rx="12" fill="#6F4E37"/>
+  <rect x="490" y="220" width="120" height="210" rx="12" fill="#6F4E37"/>
+  <rect x="150" y="180" width="160" height="28" rx="14" fill="#FFFDF7"/>
+  <rect x="310" y="150" width="160" height="28" rx="14" fill="#FFFDF7"/>
+  <rect x="470" y="180" width="160" height="28" rx="14" fill="#FFFDF7"/>
+  <text x="400" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6F4E37">Grain Storage</text>
+</svg>

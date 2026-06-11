@@ -1,0 +1,14 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="32" fill="#FFF8E7"/>
+  <rect x="90" y="120" width="620" height="360" rx="24" fill="#6F4E37"/>
+  <rect x="130" y="160" width="180" height="110" rx="14" fill="#D4A017"/>
+  <rect x="340" y="160" width="180" height="110" rx="14" fill="#F2C96B"/>
+  <rect x="550" y="160" width="120" height="110" rx="14" fill="#D4A017"/>
+  <rect x="150" y="310" width="140" height="120" rx="12" fill="#FFFDF7"/>
+  <rect x="330" y="310" width="180" height="120" rx="12" fill="#FFFDF7"/>
+  <rect x="540" y="310" width="100" height="120" rx="12" fill="#FFFDF7"/>
+  <circle cx="210" cy="370" r="24" fill="#6F4E37"/>
+  <circle cx="420" cy="370" r="24" fill="#6F4E37"/>
+  <circle cx="590" cy="370" r="24" fill="#6F4E37"/>
+  <text x="400" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6F4E37">Flour Mill Machinery</text>
+</svg>

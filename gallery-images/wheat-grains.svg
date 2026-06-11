@@ -1,0 +1,10 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="32" fill="#FFF8E7"/>
+  <circle cx="240" cy="300" r="150" fill="#D4A017"/>
+  <circle cx="420" cy="250" r="140" fill="#F2C96B"/>
+  <circle cx="580" cy="320" r="120" fill="#D4A017"/>
+  <ellipse cx="240" cy="300" rx="95" ry="60" fill="#6F4E37" opacity="0.85"/>
+  <ellipse cx="420" cy="250" rx="85" ry="55" fill="#6F4E37" opacity="0.8"/>
+  <ellipse cx="580" cy="320" rx="75" ry="50" fill="#6F4E37" opacity="0.8"/>
+  <text x="400" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6F4E37">Fresh Wheat Grains</text>
+</svg>

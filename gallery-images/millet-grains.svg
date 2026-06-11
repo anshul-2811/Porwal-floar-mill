@@ -1,0 +1,9 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="32" fill="#FFF8E7"/>
+  <rect x="140" y="180" width="520" height="250" rx="28" fill="#FDF3D5"/>
+  <circle cx="250" cy="305" r="90" fill="#D4A017"/>
+  <circle cx="400" cy="290" r="100" fill="#F2C96B"/>
+  <circle cx="550" cy="310" r="90" fill="#D4A017"/>
+  <path d="M180 420 C260 380, 340 380, 420 420 C500 460, 580 460, 660 420" stroke="#6F4E37" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <text x="400" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6F4E37">Millet & Grain Collection</text>
+</svg>
