@@ -1,6 +1,6 @@
 const translations = {
   en: {
-    brandName: 'Kameriya Flour Mill',
+    brandName: 'Porwal Flour Mill',
     brandTagline: 'Fresh from the mill',
     navAbout: 'About',
     navProducts: 'Products',
@@ -32,7 +32,7 @@ const translations = {
     process2Text: 'Dust, stones, and impurities are removed before milling begins.',
     process3Title: '3. Grinding & Packaging',
     process3Text: 'The final flour is ground, tested, packed, and sealed for freshness.',
-    footerTitle: 'Kameriya Flour Mill',
+    footerTitle: 'Porwal Flour Mill',
     footerText: 'Your trusted source for fresh flours and whole grains.',
     footerContact: 'Contact Us',
     footerWhatsApp: 'WhatsApp Order',
@@ -40,7 +40,7 @@ const translations = {
     aboutTitle: 'A trusted flour mill built on tradition, quality, and service',
     aboutIntro: 'We have spent years refining our mill operations to deliver nutritious flours and grains that meet the expectations of homes, restaurants, and traders.',
     storyTitle: 'Our story',
-    storyText: 'Kameriya Flour Mill began with a simple goal: provide fresh, wholesome grains and flours to local communities without compromising on quality. Today, we combine age-old milling techniques with sanitary processing and strict quality control.',
+    storyText: 'Porwal Flour Mill began with a simple goal: provide fresh, wholesome grains and flours to local communities without compromising on quality. Today, we combine age-old milling techniques with sanitary processing and strict quality control.',
     valuesTitle: 'Why customers choose us',
     value1: 'Hygienic processing and modern packaging',
     value2: 'Transparent sourcing and consistent quality',
@@ -87,7 +87,7 @@ const translations = {
     submitLabel: 'Submit Inquiry'
   },
   hi: {
-    brandName: 'कमेरिया फ्लूर मिल',
+    brandName: 'पोरवाल फ्लूर मिल',
     brandTagline: 'मिल से ताज़ा',
     navAbout: 'हमारे बारे में',
     navProducts: 'उत्पाद',
@@ -119,7 +119,7 @@ const translations = {
     process2Text: 'मिलिंग शुरू होने से पहले धूल, पत्थर और अशुद्धियों को हटा दिया जाता है।',
     process3Title: '3. पीसना और पैकेजिंग',
     process3Text: 'अंतिम आटा पीसा जाता है, उसकी जांच की जाती है, पैक किया जाता है और ताजगी के लिए सील किया जाता है।',
-    footerTitle: 'कमेरिया फ्लूर मिल',
+    footerTitle: 'पोरवाल फ्लूर मिल',
     footerText: 'ताज़े आटे और पूरे अनाज के लिए आपका विश्वसनीय स्रोत।',
     footerContact: 'हमसे संपर्क करें',
     footerWhatsApp: 'व्हाट्सऐप ऑर्डर',
@@ -127,7 +127,7 @@ const translations = {
     aboutTitle: 'परंपरा, गुणवत्ता और सेवा पर आधारित एक भरोसेमंद फ्लूर मिल',
     aboutIntro: 'हमने स्थानीय घरों, रेस्तरां और व्यापारियों की अपेक्षाओं को पूरा करने के लिए अपनी मिल संचालन को परिष्कृत करने में वर्षों बिताए हैं।',
     storyTitle: 'हमारी कहानी',
-    storyText: 'कमेरिया फ्लूर मिल की शुरुआत एक सरल लक्ष्य से हुई: स्थानीय comunidades को गुणवत्ता से समझौता किए बिना ताज़ा, पौष्टिक अनाज और आटा प्रदान करना। आज हम पुराने समय की मिलिंग तकनीकों को स्वच्छ प्रसंस्करण और सख्त गुणवत्ता नियंत्रण के साथ जोड़ते हैं।',
+    storyText: 'पोरवाल फ्लूर मिल की शुरुआत एक सरल लक्ष्य से हुई: स्थानीय comunidades को गुणवत्ता से समझौता किए बिना ताज़ा, पौष्टिक अनाज और आटा प्रदान करना। आज हम पुराने समय की मिलिंग तकनीकों को स्वच्छ प्रसंस्करण और सख्त गुणवत्ता नियंत्रण के साथ जोड़ते हैं।',
     valuesTitle: 'ग्राहक हमें क्यों चुनते हैं',
     value1: 'स्वच्छ प्रसंस्करण और आधुनिक पैकेजिंग',
     value2: 'पारदर्शी सोर्सिंग और लगातार गुणवत्ता',
